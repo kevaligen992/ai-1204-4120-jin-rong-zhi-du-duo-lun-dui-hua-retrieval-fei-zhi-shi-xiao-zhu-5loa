@@ -1,0 +1,36 @@
+{
+  "service_name": "policy_rag_revoker",
+  "storage": {
+    "wal_busy_timeout_ms": 5000,
+    "synchronous_mode": "NORMAL"
+  },
+  "sectioner": {
+    "min_clause_chars": 8,
+    "preserve_exact_unicode_offsets": true
+  },
+  "multiturn": {
+    "max_history_turns": 12,
+    "default_jurisdiction": "CN-MAINLAND",
+    "default_product_line": "general_compliance",
+    "max_carried_topics": 5
+  },
+  "retrieval": {
+    "bm25_k1": 1.4,
+    "bm25_b": 0.75,
+    "dense_dim": 96,
+    "rrf_k": 40,
+    "bm25_weight": 0.48,
+    "dense_weight": 0.52,
+    "calibration_slope": 1.35,
+    "default_top_k": 5,
+    "min_lexical_or_dense_score": 0.12
+  },
+  "citation_gate": {
+    "temperature": 0.65,
+    "min_sentence_support": 0.24,
+    "min_calibrated_confidence": 0.42,
+    "min_retrieval_fused_score": 0.18,
+    "max_answer_sentences": 4,
+    "strict_zero_repealed": true
+  }
+}

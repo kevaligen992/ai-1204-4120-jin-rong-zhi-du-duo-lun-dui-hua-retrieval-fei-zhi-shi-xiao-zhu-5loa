@@ -1,0 +1,50 @@
+{
+  "regulations": [
+    {
+      "rule_id": "CSRC-MARGIN-2023",
+      "rule_family": "BROKERAGE_MARGIN_RATIO",
+      "title": "证券公司融资融券保证金与担保比例暂行规定（2023版）",
+      "issuer": "中国证监会",
+      "product_line": "brokerage_margin",
+      "jurisdiction": "CN-MAINLAND",
+      "effective_from": "2023-09-01",
+      "raw_text": "第一条 投资者融资买入证券时，融资保证金比例不得低于80%，融券保证金比例不得低于50%。\n第二条 客户信用证券账户维持担保比例低于130%时，证券公司应当通知客户在两个交易日内追加担保物。\n（一）普通投资者追加担保物后的维持担保比例不得低于140%。\n（二）专业投资者在签署补充协议后，经券商风控审批可将追保后的恢复线设定为135%。"
+    },
+    {
+      "rule_id": "NFRA-WEALTH-2024",
+      "rule_family": "BANK_WEALTH_SUITABILITY",
+      "title": "商业银行代销净值型理财产品销售适当性指引（2024版）",
+      "issuer": "国家金融监督管理总局",
+      "product_line": "wealth_management",
+      "jurisdiction": "CN-MAINLAND",
+      "effective_from": "2024-01-01",
+      "raw_text": "第三条 商业银行代销公募及私募理财产品前，应当完成投资者风险承受能力评估，并确保产品风险等级与客户风险承受能力相匹配。\n第四条 向个人普通投资者销售风险等级为R4及以上的理财产品时，应当在营业网点或经认证的远程视频渠道实施录音录像双录留痕，并设置不少于24小时的冷静期。"
+    },
+    {
+      "rule_id": "CSRC-PFUND-2024",
+      "rule_family": "PRIVATE_FUND_LEVERAGE",
+      "title": "私募证券投资基金杠杆上限与风险准备金规则（2024版）",
+      "issuer": "中国证券投资基金业协会",
+      "product_line": "private_fund",
+      "jurisdiction": "CN-MAINLAND",
+      "effective_from": "2024-03-01",
+      "raw_text": "第五条 固定收益类私募证券投资基金的总资产与净资产比例不得超过200%，权益类私募基金杠杆比例不得超过140%。\n第六条 私募基金管理人应当按管理费收入的10%计提风险准备金，用于弥补因操作失误导致的基金财产损失。"
+    }
+  ],
+  "multiturn_queries": [
+    {
+      "session_id": "demo-margin-session",
+      "question": "2024年6月1日证券公司融资融券的融资保证金比例和维持担保比例最低是多少？",
+      "inquiry_date": "2024-06-01"
+    },
+    {
+      "session_id": "demo-margin-session",
+      "question": "那如果是专业投资者呢，追保恢复线有什么要求？"
+    },
+    {
+      "session_id": "demo-wealth-session",
+      "question": "2024年8月商业银行代销R4等级理财产品需要双录留痕和冷静期吗？",
+      "inquiry_date": "2024-08-01"
+    }
+  ]
+}

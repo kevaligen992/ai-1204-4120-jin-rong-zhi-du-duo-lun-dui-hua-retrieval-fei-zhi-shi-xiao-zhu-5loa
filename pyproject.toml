@@ -1,0 +1,14 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policy-rag-revoker"
+version = "0.1.0"
+description = "Financial compliance multi-turn RAG retrieval, repeal propagation, and sentence-level citation verification service"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+policy-rag-revoker = "policy_rag_revoker.cli:main"

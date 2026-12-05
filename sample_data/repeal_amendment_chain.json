@@ -1,0 +1,41 @@
+{
+  "replacement_regulations": [
+    {
+      "rule_id": "CSRC-MARGIN-2025",
+      "rule_family": "BROKERAGE_MARGIN_RATIO",
+      "title": "证券公司融资融券保证金与担保比例管理办法（2025修订版）",
+      "issuer": "中国证监会",
+      "product_line": "brokerage_margin",
+      "jurisdiction": "CN-MAINLAND",
+      "effective_from": "2025-02-01",
+      "raw_text": "第一条 投资者融资买入证券时，融资保证金比例调整为不得低于100%，融券保证金比例不得低于80%。\n第二条 客户信用证券账户维持担保比例低于135%时，证券公司应当通知客户在一个交易日内追加担保物，追加后维持担保比例不得低于145%。"
+    },
+    {
+      "rule_id": "NFRA-WEALTH-2025-SUPP",
+      "rule_family": "BANK_WEALTH_SUITABILITY",
+      "title": "关于修订商业银行高风险理财销售双录条款的通知（2025）",
+      "issuer": "国家金融监督管理总局",
+      "product_line": "wealth_management",
+      "jurisdiction": "CN-MAINLAND",
+      "effective_from": "2025-02-15",
+      "raw_text": "第四条 向个人普通投资者销售风险等级为R3及以上的高波动理财产品时，均须完成全程录音录像双录留痕，并设置不少于48小时的冷静期。"
+    }
+  ],
+  "repeal_edges": [
+    {
+      "source_rule_id": "CSRC-MARGIN-2025",
+      "target_rule_id": "CSRC-MARGIN-2023",
+      "relation": "REPEALS",
+      "effective_at": "2025-02-01",
+      "reason": "2025修订版全面废止2023暂行规定并上调保证金与维持担保比例要求"
+    },
+    {
+      "source_rule_id": "NFRA-WEALTH-2025-SUPP",
+      "target_rule_id": "NFRA-WEALTH-2024",
+      "relation": "PARTIAL_AMENDS",
+      "target_article_no": "ART-4",
+      "effective_at": "2025-02-15",
+      "reason": "仅修订2024版第四条关于双录留痕与冷静期的门槛要求"
+    }
+  ]
+}

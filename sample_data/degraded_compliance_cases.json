@@ -1,0 +1,95 @@
+{
+  "unicode_fullwidth_rule": {
+    "rule_id": "NFRA-UNICODE-2025",
+    "rule_family": "UNICODE_OFFSET_TEST",
+    "title": "跨境理财通业务信息披露规范（含全角标点与符号）",
+    "issuer": "监管联合工作组",
+    "product_line": "wealth_management",
+    "jurisdiction": "CROSS-BORDER",
+    "effective_from": "2025-01-01",
+    "raw_text": "　　第１２条　银行开展跨境理财通业务，单个投资者投资额度上限为￥３００万元（含本金）　。\n（１）机构须以中文与英文同步披露费率，不得隐瞒年化托管费率０．２５％。\n（２）跨境资金汇划须经专用闭式通道账户核验，并在Ｔ＋１日内报送监测数据。"
+  },
+  "cyclic_repeal_case": {
+    "rules": [
+      {
+        "rule_id": "RULE-CYC-A",
+        "rule_family": "CYCLE_TEST",
+        "title": "循环废止测试制度A",
+        "issuer": "合规测试委员会",
+        "product_line": "brokerage_margin",
+        "jurisdiction": "CN-MAINLAND",
+        "effective_from": "2024-01-01",
+        "raw_text": "第一条 本制度A用于验证有向废止链环路拦截机制。"
+      },
+      {
+        "rule_id": "RULE-CYC-B",
+        "rule_family": "CYCLE_TEST",
+        "title": "循环废止测试制度B",
+        "issuer": "合规测试委员会",
+        "product_line": "brokerage_margin",
+        "jurisdiction": "CN-MAINLAND",
+        "effective_from": "2024-06-01",
+        "raw_text": "第一条 本制度B声明废止制度A并作为修订版本发布。"
+      }
+    ],
+    "edges": [
+      {
+        "source_rule_id": "RULE-CYC-B",
+        "target_rule_id": "RULE-CYC-A",
+        "relation": "REPEALS",
+        "effective_at": "2024-06-01",
+        "reason": "B废止A"
+      },
+      {
+        "source_rule_id": "RULE-CYC-A",
+        "target_rule_id": "RULE-CYC-B",
+        "relation": "REPEALS",
+        "effective_at": "2024-09-01",
+        "reason": "非法反向废止形成环路A->B->A"
+      }
+    ]
+  },
+  "exact_boundary_case": {
+    "rule": {
+      "rule_id": "RULE-BOUNDARY-2024",
+      "rule_family": "BOUNDARY_TEST",
+      "title": "废止日零点边界测试办法",
+      "issuer": "合规测试委员会",
+      "product_line": "retail_lending",
+      "jurisdiction": "CN-MAINLAND",
+      "effective_from": "2024-01-01",
+      "repealed_at": "2025-01-01",
+      "raw_text": "第一条 个人消费贷款授信有效期原则上不超过三年，严禁流入证券市场。"
+    },
+    "boundary_inquiry_ts": "2025-01-01T00:00:00Z"
+  },
+  "overlapping_window_case": {
+    "first_rule": {
+      "rule_id": "RULE-OVLP-V1",
+      "rule_family": "OVERLAP_TEST_FAMILY",
+      "title": "重叠生效窗口制度V1",
+      "issuer": "合规测试委员会",
+      "product_line": "private_fund",
+      "jurisdiction": "CN-MAINLAND",
+      "effective_from": "2024-01-01",
+      "repealed_at": "2025-06-01",
+      "raw_text": "第一条 私募基金风险准备金计提比例为管理费收入的10%。"
+    },
+    "second_rule": {
+      "rule_id": "RULE-OVLP-V2",
+      "rule_family": "OVERLAP_TEST_FAMILY",
+      "title": "重叠生效窗口制度V2",
+      "issuer": "合规测试委员会",
+      "product_line": "private_fund",
+      "jurisdiction": "CN-MAINLAND",
+      "effective_from": "2024-07-01",
+      "repealed_at": "2025-12-01",
+      "raw_text": "第一条 私募基金风险准备金计提比例上调为管理费收入的15%。"
+    }
+  },
+  "ood_query_case": {
+    "session_id": "degraded-ood-session",
+    "question": "明天上海外滩天气适合穿短袖以及火星光伏电价是多少？",
+    "inquiry_date": "2025-03-10"
+  }
+}
